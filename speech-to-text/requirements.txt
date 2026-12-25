@@ -1,0 +1,7 @@
+onnx-asr==0.13.0
+onnxruntime==1.32.0
+numpy==2.5.5
+av==19.1.0
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
