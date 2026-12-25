@@ -75,7 +75,7 @@ flowchart LR
 | [llama.cpp-patches](llama.cpp-patches/README.ru.md) | две небольшие правки для старого железа и переделка файла зрения |
 | [open-webui-filters](open-webui-filters) | четыре фильтра для чата на русском и 321 проверка |
 | [speech-to-text](speech-to-text) | служба GigaAM v4 с адресами как у OpenAI |
-| [exam](exam/README.ru.md) | 115 вопросов на русском для маленьких домашних помощников и скрипт |
+| [exam](exam/README.ru.md) | 115 вопросов на русском для маленьких домашних помощников и скрипт. Есть и на [Hugging Face](https://huggingface.co/datasets/MrCoquin/ru-home-assistant-exam) |
 | [tools](tools) | скрипт, который подбирает настройки llama-server и всегда возвращает сервис на место |
 | [agent-tasks](agent-tasks) | как писались задания для ИИ-агента |
 
