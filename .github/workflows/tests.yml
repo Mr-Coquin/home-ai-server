@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  filters:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install aiohttp httpx pydantic
+      - run: bash open-webui-filters/tests/run.sh
+      - run: gcc -O2 -Wall -o /tmp/mmproj_to_q8 llama.cpp-patches/mmproj_to_q8.c -lm
