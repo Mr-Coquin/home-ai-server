@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+autotune.json
+answers.jsonl
+speech-to-text/models/
+venv/
