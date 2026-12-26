@@ -76,6 +76,7 @@ flowchart LR
 | [open-webui-filters](open-webui-filters) | четыре фильтра для чата на русском и 321 проверка |
 | [speech-to-text](speech-to-text) | служба GigaAM v4 с адресами как у OpenAI |
 | [exam](exam/README.ru.md) | 115 вопросов на русском для маленьких домашних помощников и скрипт. Есть и на [Hugging Face](https://huggingface.co/datasets/MrCoquin/ru-home-assistant-exam) |
+| [russian-voice](russian-voice/README.ru.md) | блокнот, который учит LFM3-Audio-2B русскому голосу. Готовая модель на [Hugging Face](https://huggingface.co/MrCoquin/LFM3-Audio-2B-ru-natasha) |
 | [tools](tools) | скрипт, который подбирает настройки llama-server и всегда возвращает сервис на место |
 | [agent-tasks](agent-tasks) | как писались задания для ИИ-агента |
 

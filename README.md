@@ -76,6 +76,7 @@ Every task has fixed rules, acceptance numbers agreed in advance, and a rollback
 | [open-webui-filters](open-webui-filters) | four filters for Russian chats with 321 checks |
 | [speech-to-text](speech-to-text) | a GigaAM v4 service with the same API as OpenAI's |
 | [exam](exam) | 115 questions in Russian for small home assistants, with a script. Also on [Hugging Face](https://huggingface.co/datasets/MrCoquin/ru-home-assistant-exam) |
+| [russian-voice](russian-voice) | a notebook that teaches LFM3-Audio-2B a Russian voice. The model is on [Hugging Face](https://huggingface.co/MrCoquin/LFM3-Audio-2B-ru-natasha) |
 | [tools](tools) | a script that tries llama-server settings and always restores the service |
 | [agent-tasks](agent-tasks) | how tasks for the AI agent were written |
 
